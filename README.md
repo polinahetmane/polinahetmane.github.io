@@ -7,8 +7,10 @@ Currently student of Corporate Communication at the University of Milan.
 
 
 ## Link
+I’m learning to create websites and familiarize with tools such as HTML, CSS, JavaScript 
+Please, see my projects attached below 
 [My exam project](https://polinahetmane.github.io/exam-website/)
-[My own project](https://github.com/ale66/learn-web-playground-2026-27/essays/polinahetmane)
+[My in-class project](https://github.com/ale66/learn-web-playground-2026-27/essays/polinahetmane)
 
 ## My actual university campus
 ![Conservatorio](conservatorio.jpg)
