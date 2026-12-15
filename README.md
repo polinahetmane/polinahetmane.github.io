@@ -11,7 +11,3 @@ I’m learning to create websites and familiarize with tools such as HTML, CSS, 
 Please, see my projects attached below 
 [My exam project](https://polinahetmane.github.io/exam-website/)
 [My in-class project](https://github.com/ale66/learn-web-playground-2026-27/essays/polinahetmane)
-
-## My actual university campus
-![Conservatorio](conservatorio.jpg)
-=======
